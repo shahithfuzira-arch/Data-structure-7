@@ -1,1 +1,1 @@
-# Data-structure-7
+#include <stdio.h>#include <stdlib.h>Struct Node{Int book;Struct Node* next;};Struct Node* top=NULL;Void push(int b){Struct Node* newNode=(struct Node*)malloc(sizeof(struct Node));newNode->book=b;newNode->next=top;top=newNode;}Void display(){Struct Node* temp=top;While(temp!=NULL){Printf(“Book %d -> “,temp->book);Temp=temp->next;}Printf(“NULL”);}Int main(){9Push(101);Push(102);Push(103);Printf(“Library Book Stack:\n”);Display();Return 0;}OUTPUT Library Book Stack:Book 103 -> Book 102 -> Book 101 -> NULL
